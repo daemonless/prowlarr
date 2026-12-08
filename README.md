@@ -19,16 +19,8 @@ Indexer manager and proxy for Sonarr, Radarr, and other *arr applications — ce
 | **Source** | [https://github.com/Prowlarr/Prowlarr](https://github.com/Prowlarr/Prowlarr) |
 | **Website** | [https://prowlarr.com/](https://prowlarr.com/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-| `develop` | **Develop branch** — pre-release/beta channel, more tested than nightly. One-way DB migrations; back up /config before switching back to release. | Alternative build. |
-| `nightly` | **Nightly branch** — bleeding-edge pre-release build. One-way DB migrations; back up /config before switching back to release. | Alternative build. |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -128,6 +120,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Prowlarr** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install prowlarr
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -172,6 +172,15 @@ Open `http://<server>:9696` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `9696` | TCP | Web UI |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+| `develop` | **Develop branch** — pre-release/beta channel, more tested than nightly. One-way DB migrations; back up /config before switching back to release. | Alternative build. |
+| `nightly` | **Nightly branch** — bleeding-edge pre-release build. One-way DB migrations; back up /config before switching back to release. | Alternative build. |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)

@@ -3,7 +3,7 @@ name: prowlarr
 x-daemonless:
   title: "Prowlarr"
   icon: ":material-magnet:"
-  category: "Media Management"
+  category: "Media Automation"
   description: "Indexer manager and proxy for Sonarr, Radarr, and other *arr applications — centralizes indexer configuration across your media stack."
   upstream_url: "https://github.com/Prowlarr/Prowlarr"
   web_url: "https://prowlarr.com/"
